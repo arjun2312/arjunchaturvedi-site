@@ -1,0 +1,5 @@
+*.py
+wrangler.jsonc
+template.html
+portrait.jpg
+.assetsignore
